@@ -2,7 +2,7 @@
   <PropertyGroup>
     <PackageId>KiteKey.AI.Azure</PackageId>
     <Description>Azure AI Speech voice listing with injectable Azure credentials and HTTP transport.</Description>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Azure.Core" Version="1.65.1" />

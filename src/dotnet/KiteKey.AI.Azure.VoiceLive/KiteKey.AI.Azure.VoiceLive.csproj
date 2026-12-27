@@ -2,7 +2,7 @@
   <PropertyGroup>
     <PackageId>KiteKey.AI.Azure.VoiceLive</PackageId>
     <Description>Azure AI Voice Live assistant, shared AI audio contracts, session lifecycle, and credential warmup.</Description>
-    <Version>0.2.1</Version>
+    <Version>0.2.2</Version>
   </PropertyGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="KiteKey.AI.Azure.VoiceLive.Tests" />

@@ -8,7 +8,7 @@
     <InternalsVisibleTo Include="KiteKey.AI.Azure.VoiceLive.Tests" />
     <PackageReference Include="Azure.AI.VoiceLive" Version="1.2.1" />
     <PackageReference Include="Azure.Core" Version="1.65.1" />
-    <PackageReference Include="KiteKey.AI.Abstractions" Version="0.1.0" />
+    <PackageReference Include="KiteKey.AI.Abstractions" Version="0.2.0" />
     <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.16" />
     <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.16" />
   </ItemGroup>

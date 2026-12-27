@@ -1,15 +1,15 @@
 <Project Sdk="Microsoft.NET.Sdk">
-  <PropertyGroup>
-    <PackageId>KiteKey.AI.Azure.VoiceLive</PackageId>
-    <Description>Azure AI Voice Live assistant, shared AI audio contracts, session lifecycle, and credential warmup.</Description>
-    <Version>0.2.2</Version>
-  </PropertyGroup>
-  <ItemGroup>
-    <InternalsVisibleTo Include="KiteKey.AI.Azure.VoiceLive.Tests" />
-    <PackageReference Include="Azure.AI.VoiceLive" Version="1.2.1" />
-    <PackageReference Include="Azure.Core" Version="1.65.1" />
-    <PackageReference Include="KiteKey.AI.Abstractions" Version="0.2.0" />
-    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.16" />
-    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.16" />
-  </ItemGroup>
+	<PropertyGroup>
+		<PackageId>KiteKey.AI.Azure.VoiceLive</PackageId>
+		<Description>Azure AI Voice Live assistant, shared AI audio contracts, session lifecycle, and credential warmup.</Description>
+		<Version>0.2.2</Version>
+	</PropertyGroup>
+	<ItemGroup>
+		<InternalsVisibleTo Include="KiteKey.AI.Azure.VoiceLive.Tests" />
+		<PackageReference Include="Azure.AI.VoiceLive" Version="1.2.1" />
+		<PackageReference Include="Azure.Core" Version="1.65.1" />
+		<PackageReference Include="KiteKey.AI.Abstractions" Version="0.2.0" />
+		<PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.16" />
+		<PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.16" />
+	</ItemGroup>
 </Project>

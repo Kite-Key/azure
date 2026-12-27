@@ -1,0 +1,12 @@
+root = true
+
+# Tabs, not spaces, in everything we write (Taylor's global convention).
+[*]
+indent_style = tab
+indent_size = 4
+tab_width = 4
+
+# YAML forbids tabs, and Markdown treats indented text as code.
+[*.{yml,yaml,md}]
+indent_style = space
+indent_size = 2

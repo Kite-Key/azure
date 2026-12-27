@@ -1,11 +1,11 @@
 <Project Sdk="Microsoft.NET.Sdk">
-  <PropertyGroup>
-    <PackageId>KiteKey.AI.Azure</PackageId>
-    <Description>Azure AI Speech voice listing with injectable Azure credentials and HTTP transport.</Description>
-    <Version>0.1.1</Version>
-  </PropertyGroup>
-  <ItemGroup>
-    <PackageReference Include="Azure.Core" Version="1.65.1" />
-    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.16" />
-  </ItemGroup>
+	<PropertyGroup>
+		<PackageId>KiteKey.AI.Azure</PackageId>
+		<Description>Azure AI Speech voice listing with injectable Azure credentials and HTTP transport.</Description>
+		<Version>0.1.1</Version>
+	</PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="Azure.Core" Version="1.65.1" />
+		<PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.16" />
+	</ItemGroup>
 </Project>

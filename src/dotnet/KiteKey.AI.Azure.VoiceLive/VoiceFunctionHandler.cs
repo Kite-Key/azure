@@ -5,4 +5,4 @@ public sealed record VoiceFunctionResult(string Output, bool EndConversation = f
 
 /// <summary>Processes a Voice Live function call without requiring a domain-specific function executor.</summary>
 public delegate Task<VoiceFunctionResult?> VoiceFunctionHandler(
-    string functionName, string arguments, string? conversationId, CancellationToken cancellationToken);
+	string functionName, string arguments, string? conversationId, CancellationToken cancellationToken);
